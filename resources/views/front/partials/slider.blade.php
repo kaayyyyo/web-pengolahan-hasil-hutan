@@ -3,7 +3,7 @@
 
       <div class="carousel-inner" role="listbox">
         @foreach($sliders as $slider)
-          <div class="carousel-item" style="background-image: url({{ asset('storage/'.$slider->getImage()) }});">
+          <div class="carousel-item" style="background-image: url({{ asset('storage/'.$slider->getImage()) }});" class="d-block w-100" alt="Slide">
             <div class="carousel-container">
               <div class="carousel-content animate__animated animate__fadeInUp">
                 <h2>{{ $slider->title }}</h2>

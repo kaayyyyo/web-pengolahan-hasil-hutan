@@ -164,4 +164,10 @@
   </div>
 </section><!-- End Portfolio Section -->
 
+<!-- Lokasi Politani Start -->
+<div class="container-fluid mt-5" style="padding: 0;">
+    <iframe src="https://maps.google.com/maps?q=Politeknik%20Pertanian%20Negeri%20Samarinda&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style="border:0; margin-bottom: -7px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<!-- Lokasi Politani End -->
+
 @endsection

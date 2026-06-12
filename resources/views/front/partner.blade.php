@@ -11,7 +11,7 @@
       <div class="row content">
         <div class="col-lg-6" data-aos="fade-right">
           <h2>Link and Match</h2>
-          <h3>Mengikuti program DitJen DIKSI, prodi TRPL menjalin kerjasama dengan berbagai Mitra yang relevan.</h3>
+          <h3>Mengikuti program DitJen DIKSI, Jurusan Lingkungan Dan Kehutanan menjalin kerjasama dengan berbagai Mitra yang relevan.</h3>
         </div>
         <div class="col-lg-6 pt-4 pt-lg-0" data-aos="fade-left">
           <p>

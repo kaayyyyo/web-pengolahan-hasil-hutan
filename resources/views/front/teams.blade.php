@@ -10,7 +10,7 @@
 
       <div class="section-title" data-aos="fade-up">
         <h2>Tim Dosen</h2>
-        <p>Program Studi Teknologi Rekayasa Perangkat Lunak</p>
+        <p>Jurusan Lingkungan dan Kehutanan</p>
       </div>
 
       <div class="row">

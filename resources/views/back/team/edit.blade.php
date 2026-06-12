@@ -15,11 +15,11 @@
             <div class="card-header">
                 <h4 class="card-title">Edit Personal</h4>
             </div>
+            <form method="post" action="{{ route('team.update', $team->id) }}" enctype="multipart/form-data">
             <div class="card-body">
                 <div class="basic-form">
-                    <form method="post" action="{{ route('team.update', $team->id) }}" enctype="multipart/form-data">
-                        @csrf
-                        @method('put')
+                    @csrf
+                    @method('put')
                         <div class="row">
                             <div class="mb-3 col-12">
                                 <label class="form-label">Nama</label>

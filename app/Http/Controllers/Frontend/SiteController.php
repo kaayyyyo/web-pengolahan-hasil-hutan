@@ -128,8 +128,8 @@ class SiteController extends Controller
 
     public function job()
     {
-        $job = Academic::whereNotNull('job')->first();
-        return view('new.akademik.profil', compact('job'));
+        $graduates = \App\Models\Graduate::orderBy('tahun_lulus', 'desc')->get();
+        return view('new.akademik.profil', compact('graduates'));
     }
 
     public function tuition()
@@ -172,6 +172,12 @@ class SiteController extends Controller
     {
         $acreditation = Program::whereNotNull('acreditation')->first();
         return view('front.acreditation', compact('acreditation'));
+    }
+
+    public function facility()
+    {
+        $facilities = \App\Models\Facility::orderBy('created_at', 'asc')->get();
+        return view('new.profil.fasilitas', compact('facilities'));
     }
 
     public function curriculum()

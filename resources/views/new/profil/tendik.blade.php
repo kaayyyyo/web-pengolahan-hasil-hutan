@@ -6,7 +6,7 @@
 
       <div class="section-title" data-aos="fade-up">
         <h2>Tenaga Kependidikan</h2>
-        <p>Jurusan Rekayasa dan komputer</p>
+        <p>Jurusan Lingkungan Dan Kehutanan</p>
       </div>
 
       <div class="row">

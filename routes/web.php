@@ -191,6 +191,22 @@ Route::group(['middleware' => ['auth']], function () {
     Route::get('/admin/partner/{id}/delete', [App\Http\Controllers\Backend\PartnerController::class, 'delete'])->name('partner.delete');
     Route::get('/admin/partner/{id}/edit', [App\Http\Controllers\Backend\PartnerController::class, 'edit'])->name('partner.edit');
     Route::put('/admin/partner/{id}/update', [App\Http\Controllers\Backend\PartnerController::class, 'update'])->name('partner.update');
+
+    Route::get('/admin/facility', [App\Http\Controllers\Backend\FacilityController::class, 'index'])->name('facility');
+    Route::get('/admin/facility/data', [App\Http\Controllers\Backend\FacilityController::class, 'datatable'])->name('facility.data');
+    Route::get('/admin/facility/create', [App\Http\Controllers\Backend\FacilityController::class, 'create'])->name('facility.create');
+    Route::post('/admin/facility/store', [App\Http\Controllers\Backend\FacilityController::class, 'store'])->name('facility.store');
+    Route::put('/admin/facility/{id}/update', [App\Http\Controllers\Backend\FacilityController::class, 'update'])->name('facility.update');
+    Route::get('/admin/facility/{id}/edit', [App\Http\Controllers\Backend\FacilityController::class, 'edit'])->name('facility.edit');
+    Route::get('/admin/facility/{id}/delete', [App\Http\Controllers\Backend\FacilityController::class, 'delete'])->name('facility.delete');
+
+    Route::get('/admin/graduate', [App\Http\Controllers\Backend\GraduateController::class, 'index'])->name('graduate');
+    Route::get('/admin/graduate/data', [App\Http\Controllers\Backend\GraduateController::class, 'datatable'])->name('graduate.data');
+    Route::get('/admin/graduate/create', [App\Http\Controllers\Backend\GraduateController::class, 'create'])->name('graduate.create');
+    Route::post('/admin/graduate/store', [App\Http\Controllers\Backend\GraduateController::class, 'store'])->name('graduate.store');
+    Route::get('/admin/graduate/{id}/edit', [App\Http\Controllers\Backend\GraduateController::class, 'edit'])->name('graduate.edit');
+    Route::put('/admin/graduate/{id}/update', [App\Http\Controllers\Backend\GraduateController::class, 'update'])->name('graduate.update');
+    Route::get('/admin/graduate/{id}/delete', [App\Http\Controllers\Backend\GraduateController::class, 'delete'])->name('graduate.delete');
 });
 
 Route::get('/', [App\Http\Controllers\Frontend\SiteController::class, 'index'])->name('site.beranda');
@@ -223,4 +239,5 @@ Route::get('/announcement', [App\Http\Controllers\Frontend\SiteController::class
 Route::get('/blogs', [App\Http\Controllers\Frontend\SiteController::class, 'blogs'])->name('site.blogs');
 Route::get('/blogs/category/{id}', [App\Http\Controllers\Frontend\SiteController::class, 'blogFilterCategory'])->name('site.blogFilterCategory');
 Route::get('/announcement/{slug}', [App\Http\Controllers\Frontend\SiteController::class, 'announcementDetail'])->name('site.announcementDetail');
+Route::get('/fasilitas', [App\Http\Controllers\Frontend\SiteController::class, 'facility'])->name('site.facility');
 Route::get('/{slug}', [App\Http\Controllers\Frontend\SiteController::class, 'blogDetail'])->name('site.blogDetail');

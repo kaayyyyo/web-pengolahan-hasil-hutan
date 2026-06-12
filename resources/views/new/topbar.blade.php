@@ -1,57 +1,51 @@
-<div
-      class="container-fluid bg-light text-black-100 py-2 px-0 d-none d-lg-block"
-    >
-      <div class="row gx-0 align-items-center">
-        <div class="col-lg-7 px-5 text-start">
-          <div class="h-100 d-inline-flex align-items-center me-4">
-            <small class="fa fa-phone-alt me-2"></small>
-            <small>081234567890</small>
-          </div>
-          <div class="h-100 d-inline-flex align-items-center me-4">
-            <small class="far fa-envelope-open me-2"></small>
-            <small>elas@gmail.com</small>
-          </div>
-          {{-- <div class="h-100 d-inline-flex align-items-center me-4">
-            <small class="far fa-clock me-2"></small>
-            <small>Mon - Fri : 09 AM - 09 PM</small>
-          </div> --}}
-          <div class="h-100 d-inline-flex align-items-center me-4">
-            <div class="time-info">
-                <small class="far fa-clock me-2"></small>
-                <small id="time"></small>
-            </div>
+<!-- ====== TOPBAR POLITANI STYLE ====== -->
+<div class="d-none d-lg-block py-2 px-0" style="background-color: #0d1520 !important; border-bottom: 1px solid rgba(45,134,255,0.3);">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Kiri: Kontak & Waktu -->
+      <div class="col-lg-8">
+        <div class="d-flex align-items-center gap-4" style="color: #9ab0cc; font-size: 0.85rem;">
+          <span>
+            <i class="bi bi-telephone-fill me-1" style="color:#2D86FF;"></i>
+            +62 541 260 421
+          </span>
+          <span>
+            <i class="bi bi-envelope-fill me-1" style="color:#2D86FF;"></i>
+            phh@politanisamarinda.ac.id
+          </span>
+          <span>
+            <i class="bi bi-clock-fill me-1" style="color:#2D86FF;"></i>
+            <span id="topbarTime"></span>
+          </span>
         </div>
-        </div>
-        <div class="col-lg-5 px-5 text-end">
-          <div class="h-100 d-inline-flex align-items-center">
-            <a class="text-black-100 ms-4" href=""
-              ><i class="fab fa-facebook-f"></i
-            ></a>
-            <a class="text-black-100 ms-4" href=""
-              ><i class="fab fa-twitter"></i
-            ></a>
-            <a class="text-black-100 ms-4" href=""
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a class="text-black-100 ms-4" href=""
-              ><i class="fab fa-instagram"></i
-            ></a>
-          </div>
+      </div>
+      <!-- Kanan: Sosial Media -->
+      <div class="col-lg-4 text-end">
+        <div class="d-flex align-items-center justify-content-end gap-3" style="color: #9ab0cc; font-size: 0.85rem;">
+          <span>Ikuti Kami:</span>
+          <a href="#" style="color:#9ab0cc;" class="topbar-social"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" style="color:#9ab0cc;" class="topbar-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" style="color:#9ab0cc;" class="topbar-social"><i class="fab fa-youtube"></i></a>
+          <a href="#" style="color:#9ab0cc;" class="topbar-social"><i class="fab fa-twitter"></i></a>
         </div>
       </div>
     </div>
+  </div>
+</div>
 
-    <script>
-      function updateTime() {
-          const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-          const date = new Date();
-          const day = days[date.getDay()];
-          const hours = date.getHours().toString().padStart(2, '0');
-          const minutes = date.getMinutes().toString().padStart(2, '0');
-          const timeString = `${day} : ${hours} AM`; // Adjust this format as needed
-          document.getElementById('time').innerText = timeString;
-      }
+<script>
+  function updateTopbarTime() {
+    const days = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+    const months = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
+    const date = new Date();
+    const timeString = `${days[date.getDay()]}, ${date.getDate()} ${months[date.getMonth()]} ${date.getFullYear()} | ${date.getHours().toString().padStart(2,'0')}:${date.getMinutes().toString().padStart(2,'0')} WITA`;
+    const el = document.getElementById('topbarTime');
+    if (el) el.innerText = timeString;
+  }
+  updateTopbarTime();
+  setInterval(updateTopbarTime, 60000);
+</script>
 
-      updateTime(); // Initial call to set the time
-      setInterval(updateTime, 60000); // Update the time every minute
-  </script>
+<style>
+  .topbar-social:hover { color: #2D86FF !important; }
+</style>

@@ -1,21 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
+	<meta name="keywords" content="admin, phh, politani, samarinda" />
+	<meta name="author" content="Tim PHH Politani Samarinda" />
 	<meta name="robots" content="" />
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Jobick : Job Admin Bootstrap 5 Template" />
-	<meta property="og:title" content="Jobick : Job Admin Bootstrap 5 Template" />
-	<meta property="og:description" content="Jobick : Job Admin Bootstrap 5 Template" />
-	<meta property="og:image" content="https://jobick.dexignlab.com/xhtml/social-image.png" />
+	<meta name="description" content="Admin Panel — Program Studi Pengolahan Hasil Hutan, Politeknik Pertanian Negeri Samarinda" />
+	<meta property="og:title" content="Admin PHH — Politani Samarinda" />
+	<meta property="og:description" content="Admin Panel — Program Studi Pengolahan Hasil Hutan" />
 	<meta name="format-detection" content="telephone=no">
 	
 	<!-- PAGE TITLE HERE -->
-	<title>Jobick Job Admin</title>
+	<title>Admin PHH — Politani Samarinda</title>
 	
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 	@include('back.partials.style')
 	
 </head>

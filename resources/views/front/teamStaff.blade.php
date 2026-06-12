@@ -10,7 +10,7 @@
 
       <div class="section-title" data-aos="fade-up">
         <h2>Tenaga Kependidikan</h2>
-        <p>Program Studi Teknologi Rekayasa Perangkat Lunak</p>
+        <p>Jurusan Lingkungan Dan Kehutanan</p>
       </div>
 
       <div class="row">

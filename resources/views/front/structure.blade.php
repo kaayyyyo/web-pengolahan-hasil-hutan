@@ -1,4 +1,4 @@
-@extends('front.partials.master')
+@extends('new.index')
 @section('breadcrumb')
   @include('front.partials.breadcrumb')
 @endsection

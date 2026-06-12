@@ -6,11 +6,11 @@
         <div class="card-header">
             <h4 class="card-title">Edit</h4>
         </div>
+        <form method="post" action="{{ route('blog.update', $blog->id) }}" enctype="multipart/form-data">
         <div class="card-body">
             <div class="basic-form">
-                <form method="post" action="{{ route('blog.update', $blog->id) }}" enctype="multipart/form-data">
-                    @csrf
-                    @method('put')
+                @csrf
+                @method('put')
                     <div class="row">
                         <div class="mb-3 col-md-6">
                             <label class="form-label">Judul</label>

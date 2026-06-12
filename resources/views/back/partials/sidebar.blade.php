@@ -4,7 +4,7 @@
 <div class="dlabnav">
     <div class="dlabnav-scroll">
         <ul class="metismenu" id="menu">
-            <li><a href="javascript:void()" aria-expanded="false">
+            <li><a href="{{ route('home') }}" aria-expanded="false">
                     <i class="flaticon-046-home"></i>
                     <span class="nav-text">Dashboard</span>
                 </a>
@@ -25,10 +25,9 @@
                 <ul aria-expanded="false">
                     {{-- <li><a href="{{ route('story') }}">Selayang Pandang</a></li> --}}
                     <li><a href="{{ route('vision') }}">Visi Misi</a></li>
-                    <li><a href="{{ route('structure') }}">Struktur Organisasi</a></li>
                     <li><a href="{{ route('team') }}">Tim Dosen dan Tendik</a></li>
-                    <li><a href="{{ route('partner') }}">Kerjasama</a></li>
                     <li><a href="{{ route('acreditation') }}">Akreditasi</a></li>
+                    <li><a href="{{ route('facility') }}">Fasilitas</a></li>
                 </ul>
             </li>
             <li><a class="has-arrow " href="javascript:void()" aria-expanded="false">
@@ -36,32 +35,10 @@
                 <span class="nav-text">Akademik</span>
                 </a>
                 <ul aria-expanded="false">
-                    <li><a href="{{ route('document') }}">Direktori Akademik</a></li>
-                    <li><a href="{{ route('job') }}">Profil Lulusan</a></li>
+                    <li><a href="{{ route('graduate') }}">Profil Lulusan</a></li>
                     <li><a href="{{ route('tuition') }}">Biaya Kuliah</a></li>
                     <li><a href="{{ route('service') }}">Layanan</a></li>
-                    <li><a href="{{ route('curriculum') }}">Kurikulum</a></li>
-                    <li><a href="{{ route('graduation') }}">Syarat Kelulusan</a></li>
-                    <li><a href="{{ route('leave') }}">Cuti Akademik</a></li>
-                    <li><a href="{{ route('repository') }}">Panduan Upload Repository</a></li>
-                </ul>
-            </li>
-            <li><a class="has-arrow " href="javascript:void()" aria-expanded="false">
-                <i class="flaticon-064-pin"></i>
-                <span class="nav-text">Riset & Pengabdian</span>
-                </a>
-                <ul aria-expanded="false">
-                    <li><a href="{{ route('research') }}">Lihat Riset dan Pengabdian</a></li>
-                </ul>
-            </li>
-            <li><a class="has-arrow " href="javascript:void()" aria-expanded="false">
-                <i class="flaticon-040-graph"></i>
-                <span class="nav-text">Unit Pendukung</span>
-                </a>
-                <ul aria-expanded="false">
-                    <li><a href="{{ route('filter') }}">Filter Galeri</a></li>
-                    <li><a href="{{ route('gallery') }}">Galeri Laboratorium</a></li>
-                    <li><a href="{{ route('organization') }}">Organisasi Mahasiswa</a></li>
+                    <li><a href="{{ route('leave') }}">Jadwal Akademik</a></li>
                 </ul>
             </li>
             <li><a class="has-arrow " href="javascript:void()" aria-expanded="false">
@@ -95,7 +72,6 @@
                 </a>
                 <ul aria-expanded="false">
                     <li><a href="{{ route('faq') }}">F.A.Q</a></li>
-                    <li><a href="{{ route('scholarship')}}">Beasiswa</a></li>
                 </ul>
             </li>
             <li><a class="has-arrow " href="javascript:void()" aria-expanded="false">
@@ -109,13 +85,17 @@
         </li>
         
         </ul>
-        <div class="plus-box">
-            <p class="fs-14 font-w600 mb-2">The Best PBL Team<br>Web Jurusan<br></p>
+
+        <!-- Plus Box: Quick Info -->
+        <div class="plus-box" style="background: linear-gradient(135deg, #2D86FF 0%, #1a5cbf 100%); border-radius: 14px; padding: 20px 15px; margin: 15px; text-align: center;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+                <i class="flaticon-046-home" style="color: #fff; font-size: 16px;"></i>
+            </div>
+            <p class="fs-14 font-w600 mb-2" style="color: #fff;">Kembali ke Website</p>
+            <a href="{{ url('/') }}" target="_blank" class="btn btn-sm" style="background: rgba(255,255,255,0.2); color: #fff; border-radius: 8px; font-size: 12px; padding: 6px 16px; border: 1px solid rgba(255,255,255,0.3); transition: all 0.3s;">
+                Buka Website <i class="fas fa-external-link-alt ms-1" style="font-size: 10px;"></i>
+            </a>
         </div>
-        {{-- <div class="copyright">
-            <p><strong>Jobick Job Admin</strong> © 2021 All Rights Reserved</p>
-            <p class="fs-12">Made with <span class="heart"></span> by DexignLabs</p>
-        </div> --}}
     </div>
 </div>
 <!--**********************************

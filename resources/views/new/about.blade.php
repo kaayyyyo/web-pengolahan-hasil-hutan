@@ -1,60 +1,99 @@
-<section id="about" class="about">
-  <div class="container" data-aos="fade-up">
+<section id="about" class="py-5" style="background: #f8faff;">
+  <div class="container">
 
-    <div class="section-header">
-      <h2>Jurusan LINGKUNGAN DAN KEHUTANAN</h2>
-      <h2>Visi dan Misi</h2>
-      {{-- <h3>Visi</h3>
-      <p>Menjadi Program Studi unggulan penyelenggara pendidikan sarjana sains terapan dalam bidang manajemen perkebunan yang menunjang pembangunan perkebunan berstandar internasional</p> --}}
-    </div>
-
-    <style>
-      .section-header {
-        text-align: center;
-      }
-    </style>
-
-    <div class="row gy-4">
-      <div class="col-lg-6">
-        <h3>Visi</h3>
-        <p>Menjadikan jurusan berkualitas unggul dan berkembang dalam pengelolaan pendidikan vokasi pada program studi teknik dan informatika di Kalimantan di tahun 2024.</p>
-        <h3>Misi</h3>
-        <p>1. Mengoptimalkan potensi yang ada dalam melaksanakan Tri Darma Perguruan Tinggi sebagai perguruan tinggi vokasi.</p>
-        <p>2. Menciptakan iklim kinerja yang kondusif, kebersamaan yang tinggi dan teamwork yang solid.</p>
-        <p>3. Pengembangan manajemen organisasi yang berbasis pada IT / digitalisasi. penguatan data base Jurusan.</p>
-        <p>4. Memberikan kesempatan dalam peningkatan sumberdaya manusia, baik tenaga dosen maupun kependidikan. </p>
-      <img src="{{ asset('new/assets/image/tugu.jpg') }}" class="img-fluid rounded-4 mb-4" alt="">
-        </div>
-      <div class="col-lg-6">
-        <div class="content ps-0 ps-lg-5">
-          <h3>Tujuan</h3>
-          <p>Terlaksananya proses pembelajaran yang efesien dan efektif baik teoritis maupun praktis.</p>
-          <p>Tercapainya kualitas dan kuantitas karya ilmiah baik dosen maupun mahasiswa.</p>
-          <p>Terwujudnya implementasi praktis yang bisa dirasakan masyarakat secara berkesinabungan.</p>
-          <p>Tercapainya hasil yang maksimal serta adanya “Sense of Belonging”.</p>
-          <p>Tercapainaya product unggulan yang mampu berkompetitive di dunia industry maupun di bursa kerja.</p>
-          <h3>Sasaran dan Strategi</h3>
-          <ul>
-            <li><i class="bi bi-check-circle-fill"></i> Melakukan kerja sama / kemitraan dengan dunia industry (DUDI) dan institusi pemerintah maupun swasta.</li>
-            <li><i class="bi bi-check-circle-fill"></i> Mengiatkan video branding terhadap calon input maupun out-put.</li>
-            <li><i class="bi bi-check-circle-fill"></i> Memberikan kesempatan terhadap peningkatan sumber daya manusia baik tenaga dosen maupun kependidikan.</li>
-            <li><i class="bi bi-check-circle-fill"></i> Malakukan kolaborasi dan sharing baik di lingkup internal dan external kampus dalam publikasi karya ilmia (penelitian dan pengabdian)</li>
-            <li><i class="bi bi-check-circle-fill"></i> Mengupayakan dalam peningkatan akreditasi kelembagaan berdasarkan standar nasional versi BAN PT (Baik – Baik Sekali) , (Baik Sekali – Unggul)</li>
-            <li><i class="bi bi-check-circle-fill"></i> Pengembangan jurusan dengan menambah program study baru yang serumpun dengan mencermati peluang out come di dunia kerja.</li>
-            <li><i class="bi bi-check-circle-fill"></i> Memberikan kesempatan pada mahasiswa, dosen PLP, dan administrasi dalam meningkatkan kemampuan berbahasa Inggris secara aktif serta peningkatan grade TOEFL yang mampu mensupport bidang keilmuanya masing-masing.</li>
-          </ul>
-          {{-- <p>
-            Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-            velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
-          </p> --}}
-
-          {{-- <div class="position-relative mt-4">
-            <img src="assets/img/about-2.jpg" class="img-fluid rounded-4" alt="">
-            <a href="https://www.youtube.com/watch?v=LXb3EKWsInQ" class="glightbox play-btn"></a>
-          </div> --}}
-        </div>
+    <!-- HEADER -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-8 text-center">
+        <h5 class="mb-2" style="color: #2D86FF; font-weight: 600;">
+          <i class="bi bi-bullseye me-2"></i> Identitas Program Studi
+        </h5>
+        <h2 class="fw-bold mb-3" style="color: #1a2b4c;">Visi, Misi & Tujuan</h2>
+        <div style="width:50px; height:4px; background:#2D86FF; margin:0 auto 20px; border-radius:2px;"></div>
+        <p class="text-muted">Landasan arah pengembangan Program Studi Pengelolaan Hasil Hutan yang unggul dan berdaya saing</p>
       </div>
     </div>
 
+    <div class="row g-4">
+
+      <!-- VISI -->
+      <div class="col-lg-6">
+        <div class="p-4 h-100 rounded-4 border-0 shadow-sm about-card-politani" style="background: #fff; border-left: 4px solid #2D86FF !important;">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width:50px;height:50px;background:rgba(45,134,255,0.12);">
+              <i class="bi bi-eye-fill fs-4" style="color: #2D86FF;"></i>
+            </div>
+            <h4 class="fw-bold mb-0" style="color: #1a2b4c;">Visi</h4>
+          </div>
+          <p class="text-muted mb-0" style="line-height:1.9; font-size: 0.97rem;">
+            Menjadi program studi vokasi unggulan yang memiliki daya saing nasional
+            dalam bidang pengelolaan hasil hutan berbasis teknologi dan keberlanjutan.
+          </p>
+        </div>
+      </div>
+
+      <!-- MISI -->
+      <div class="col-lg-6">
+        <div class="p-4 h-100 rounded-4 border-0 shadow-sm about-card-politani" style="background: #fff; border-left: 4px solid #1a2b4c !important;">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width:50px;height:50px;background:rgba(26,43,76,0.1);">
+              <i class="bi bi-card-checklist fs-4" style="color: #1a2b4c;"></i>
+            </div>
+            <h4 class="fw-bold mb-0" style="color: #1a2b4c;">Misi</h4>
+          </div>
+          <ul class="list-unstyled text-muted mb-0" style="line-height: 2.1; font-size: 0.97rem;">
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#2D86FF;flex-shrink:0;"></i> Menyelenggarakan pendidikan vokasi berkualitas tinggi.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#2D86FF;flex-shrink:0;"></i> Mengembangkan penelitian terapan berbasis IPTEKS.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#2D86FF;flex-shrink:0;"></i> Melaksanakan pengabdian kepada masyarakat secara berkelanjutan.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TUJUAN -->
+      <div class="col-lg-6">
+        <div class="p-4 h-100 rounded-4 border-0 shadow-sm about-card-politani" style="background: #fff; border-left: 4px solid #20c997 !important;">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width:50px;height:50px;background:rgba(32,201,151,0.12);">
+              <i class="bi bi-flag-fill fs-4" style="color: #20c997;"></i>
+            </div>
+            <h4 class="fw-bold mb-0" style="color: #1a2b4c;">Tujuan</h4>
+          </div>
+          <ul class="list-unstyled text-muted mb-0" style="line-height: 2.1; font-size: 0.97rem;">
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#20c997;flex-shrink:0;"></i> Menghasilkan tenaga profesional kompeten di bidang kehutanan.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#20c997;flex-shrink:0;"></i> Mendukung pengembangan industri hasil hutan nasional.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#20c997;flex-shrink:0;"></i> Mewujudkan lingkungan akademik yang inovatif dan berdampak.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SASARAN -->
+      <div class="col-lg-6">
+        <div class="p-4 h-100 rounded-4 border-0 shadow-sm about-card-politani" style="background: #fff; border-left: 4px solid #fd7e14 !important;">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="rounded-3 d-flex align-items-center justify-content-center" style="width:50px;height:50px;background:rgba(253,126,20,0.12);">
+              <i class="bi bi-graph-up-arrow fs-4" style="color: #fd7e14;"></i>
+            </div>
+            <h4 class="fw-bold mb-0" style="color: #1a2b4c;">Sasaran</h4>
+          </div>
+          <ul class="list-unstyled text-muted mb-0" style="line-height: 2.1; font-size: 0.97rem;">
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#fd7e14;flex-shrink:0;"></i> Lulusan profesional dan siap kerja di bidangnya.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#fd7e14;flex-shrink:0;"></i> IPK rata-rata lulusan ≥ 3.00.</li>
+            <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill mt-1" style="color:#fd7e14;flex-shrink:0;"></i> Masa tunggu kerja maksimal 6 bulan setelah lulus.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
   </div>
 </section>
+
+<style>
+  .about-card-politani {
+    border-left-width: 4px !important;
+    border-style: solid !important;
+    transition: all 0.3s;
+  }
+  .about-card-politani:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.09) !important;
+  }
+</style>

@@ -15,10 +15,10 @@
             {{-- <div class="card-header">
                 <h4 class="card-title">Create a Blog</h4>
             </div> --}}
+            <form method="post" action="{{ route('blog.store') }}" enctype="multipart/form-data">
             <div class="card-body">
                 <div class="basic-form">
-                    <form method="post" action="{{ route('blog.store') }}" enctype="multipart/form-data">
-                        @csrf
+                    @csrf
                         <div class="mb-3">
                             <label for="name">Judul</label>
                             <input type="text" name="name" class="form-control form-control-lg 
@@ -53,12 +53,12 @@
                             <label>Blog Content</label>
                             <textarea name="content" class="form-control" rows="4" id="summernote">{{ old('content') }}</textarea>
                         </div>
-                    </div>
                 </div>
-                <div class="card-footer">
-                    <a href="{{ route('blog') }}" class="btn btn-info">Close</a>
-                    <button type="submit" class="btn btn-primary">Save</button>
-                </div>
+            </div>
+            <div class="card-footer">
+                <a href="{{ route('blog') }}" class="btn btn-info">Close</a>
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
             </form>
         </div>
 
