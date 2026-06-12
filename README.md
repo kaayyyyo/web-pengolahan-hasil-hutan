@@ -16,4 +16,5 @@ Aplikasi web untuk pengelolaan data hasil hutan yang dibangun menggunakan Larave
 - Bootstrap
 
 ## Developer
-Rahka Yassar
+Muhammad Rahka Yassar Renufinnian H233600435
+Muhammad Agus Rijali H233600427
